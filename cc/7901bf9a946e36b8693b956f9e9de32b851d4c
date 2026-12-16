@@ -1,0 +1,23 @@
+.github/workflows/ci.yml
+  s_34c032deea6a7b::t_07e8f904b65e6b 14-25
+  s_34c032deea6a7b::t_8da192a702b160 11-13
+  s_34c032deea6a7b::t_fe7ee757ac3272 26-28
+.github/workflows/draft-release.yml
+  s_34c032deea6a7b::t_cc85ab3815adfe 1-90
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "cc7901bf9a946e36b8693b956f9e9de32b851d4c",
+  "prompts": {},
+  "sessions": {
+    "s_34c032deea6a7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d4a1180c-fb10-41fe-a94a-be3ca8e533fd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
