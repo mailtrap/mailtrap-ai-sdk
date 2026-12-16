@@ -1,0 +1,51 @@
+src/config.ts
+  s_34c032deea6a7b::t_6e60c7751e7368 12-14
+  s_34c032deea6a7b::t_a983f72b348b86 48-49
+  s_34c032deea6a7b::t_bec81c20f25911 61,72,89,93,95-98,107,119,125,144
+  s_34c032deea6a7b::t_c77d3c9b584057 11,15,17,20,22,25,27,30,32-37
+  s_34c032deea6a7b::t_b7644b2b3c25cc 8-10
+  s_34c032deea6a7b::t_331f5520e733d8 16
+  s_34c032deea6a7b::t_b0aabab5e4288a 18-19
+  s_34c032deea6a7b::t_c1bc36cbe44c3b 21
+  s_34c032deea6a7b::t_891546ad07f1e8 23-24
+  s_34c032deea6a7b::t_069bfb3a90c3e1 26
+  s_34c032deea6a7b::t_95345addb31ed1 28-29
+  s_34c032deea6a7b::t_fd42df886c2249 31
+  s_34c032deea6a7b::t_b5d1e70756e9df 38-40,45-47
+  s_34c032deea6a7b::t_ab6289e9fbd2de 50-52,58-60
+  s_34c032deea6a7b::t_c7128dbaf18392 62-64,69-71
+  s_34c032deea6a7b::t_682d61d3e43892 73-75,86-88
+  s_34c032deea6a7b::t_cd15f383ee4997 90-92
+  s_34c032deea6a7b::t_4e422f19334c28 94
+  s_34c032deea6a7b::t_869fb62812ab3b 99-101,104-106
+  s_34c032deea6a7b::t_9ad48ada64568e 108-110,116-118
+  s_34c032deea6a7b::t_9ea4a7dfd09fd2 120-124
+  s_34c032deea6a7b::t_5c5c3ca52c8b9f 126-128,141-143
+  s_34c032deea6a7b::t_a07f45c3b1628c 145-147
+src/schemas.ts
+  s_34c032deea6a7b::t_0a58ca3aa666e8 57-60,63,65-66
+  s_34c032deea6a7b::t_63991790adb377 61-62,64
+  s_34c032deea6a7b::t_97d495a7ddafa2 8-23,52-53,55,69
+  s_34c032deea6a7b::t_4924224e042890 5-7
+  s_34c032deea6a7b::t_23117d5e7c4765 24-26,49-51
+  s_34c032deea6a7b::t_931ae021dbddb0 54
+  s_34c032deea6a7b::t_c3402c628dc4cf 56
+  s_34c032deea6a7b::t_ea5f93826c8fb1 67-68
+  s_34c032deea6a7b::t_528df4d2b9c63d 70
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "e04af55a2c28e77017a00c475d8ae43c76c80a83",
+  "prompts": {},
+  "sessions": {
+    "s_34c032deea6a7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d4a1180c-fb10-41fe-a94a-be3ca8e533fd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
