@@ -1,0 +1,16 @@
+src/index.ts
+  h_36a957dc058c42 1-98
+test/tools.test.ts
+  h_36a957dc058c42 1-104
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "45c026c9eb0d31e76c818db4ec5de73d21b05ab1",
+  "prompts": {},
+  "humans": {
+    "h_36a957dc058c42": {
+      "author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
