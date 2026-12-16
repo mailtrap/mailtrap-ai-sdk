@@ -1,0 +1,60 @@
+src/send.ts
+  s_34c032deea6a7b::t_f3649f105020c2 30-31
+  s_34c032deea6a7b::t_605fc338ba2766 5,10-15
+  s_34c032deea6a7b::t_77da019623eb8d 27,44,46-58,63,96,98,120,122,124,145,147,150,186
+  s_34c032deea6a7b::t_8a1b3c0666e869 2-4
+  s_34c032deea6a7b::t_3a74288f347ea9 6-9
+  s_34c032deea6a7b::t_351235254a4e9f 16-18,24-26
+  s_34c032deea6a7b::t_f797df280319bb 28-29
+  s_34c032deea6a7b::t_140d75d14979b8 32-34,41-43
+  s_34c032deea6a7b::t_362a980823ee61 45
+  s_34c032deea6a7b::t_9fa25084f2642d 59-62
+  s_34c032deea6a7b::t_b3ee5e69bbbd57 64-66,93-95
+  s_34c032deea6a7b::t_bd3ce9cd96bee4 97
+  s_34c032deea6a7b::t_1af5c802656926 99-101,117-119
+  s_34c032deea6a7b::t_c4e4ef2b682c2b 121
+  s_34c032deea6a7b::t_030271c7c5ac15 123
+  s_34c032deea6a7b::t_f52bf856d0e7a4 125-127,142-144
+  s_34c032deea6a7b::t_fcbfa30c4a1a4d 146
+  s_34c032deea6a7b::t_04e0cda0dc14fe 148-149
+  s_34c032deea6a7b::t_403c12804facc6 151-153,183-185
+test/send.test.ts
+  s_34c032deea6a7b::t_05f1f18a009427 14,41,43-91,95-96,100,102-103,106,111-112,122-123,128,130-131,139-140,145,164,170,192,211,220,226,229
+  s_34c032deea6a7b::t_54500031e1b03d 11-13
+  s_34c032deea6a7b::t_22d93ca37deeb5 15-17,38-40
+  s_34c032deea6a7b::t_144b66d10806fa 42
+  s_34c032deea6a7b::t_fad590ba0a9b73 92-94
+  s_34c032deea6a7b::t_612b00cfad0d73 97-99
+  s_34c032deea6a7b::t_0724e2f2da2993 101
+  s_34c032deea6a7b::t_13e56b1707a52f 104-105
+  s_34c032deea6a7b::t_8110596898c324 107-110
+  s_34c032deea6a7b::t_a86825f6301964 113-115,119-121
+  s_34c032deea6a7b::t_bf9f3c0207d044 124-127
+  s_34c032deea6a7b::t_c502e7744c87e5 129
+  s_34c032deea6a7b::t_a0f6f17b7ea68f 132-134,136-138
+  s_34c032deea6a7b::t_fea38481d7b651 141-144
+  s_34c032deea6a7b::t_e36eb3cbaeea6c 146-148,161-163
+  s_34c032deea6a7b::t_b9a94c530e1605 165-169
+  s_34c032deea6a7b::t_069bbee517e815 171-173,189-191
+  s_34c032deea6a7b::t_b0f85e978aa389 193-195,208-210
+  s_34c032deea6a7b::t_636d671290a5e7 212-214,217-219
+  s_34c032deea6a7b::t_cc1617822975ac 221-225
+  s_34c032deea6a7b::t_a6d96ae352dfa2 227-228
+  s_34c032deea6a7b::t_c2428dde7602d7 230
+---
+{
+  "schema_version": "authorship/3.0.0",
+  "git_ai_version": "1.7.8",
+  "base_commit_sha": "a5ef02649d8d9847da7b29bf98db9994cc9ac767",
+  "prompts": {},
+  "sessions": {
+    "s_34c032deea6a7b": {
+      "agent_id": {
+        "tool": "claude",
+        "id": "d4a1180c-fb10-41fe-a94a-be3ca8e533fd",
+        "model": "claude-opus-5-5"
+      },
+      "human_author": "Marcin Klocek <marcin.klocek@railsware.com>"
+    }
+  }
+}
