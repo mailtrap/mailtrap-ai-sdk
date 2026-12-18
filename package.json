@@ -1,7 +1,7 @@
 {
   "name": "mailtrap-ai-sdk",
   "description": "Mailtrap tools for the Vercel AI SDK: send emails and read and reply to inbound email from your agents.",
-  "version": "0.0.0",
+  "version": "0.1.0",
   "license": "MIT",
   "author": "Railsware Products Studio LLC",
   "repository": {
