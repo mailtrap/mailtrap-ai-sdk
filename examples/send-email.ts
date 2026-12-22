@@ -15,7 +15,7 @@ if (!from || !to) {
 const live = process.env.SEND_FOR_REAL === "1";
 
 const result = await generateText({
-  model: "openai/gpt-5-mini",
+  model: "openai/gpt-6-luna",
   tools: live
     ? mailtrapSendingTools({ from })
     : { sendEmail: sendSandboxEmail({ from }) },
