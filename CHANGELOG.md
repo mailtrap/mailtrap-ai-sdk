@@ -5,6 +5,7 @@
 ## What's Changed
 ### Changes
 * Use gpt-6-luna in the README and examples by @mklocek in https://github.com/mailtrap/mailtrap-ai-sdk/pull/2
+* Stop the AI SDK's `propertyNames` warning with OpenAI models by @mklocek in https://github.com/mailtrap/mailtrap-ai-sdk/pull/5
 ### Dependencies
 * Bump ai from 7.1.7 to 7.1.14 in the minor-and-patch group by @dependabot[bot] in https://github.com/mailtrap/mailtrap-ai-sdk/pull/3
 

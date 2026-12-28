@@ -40,8 +40,10 @@ export const templateSchema = {
     .string()
     .min(1)
     .describe("UUID of the Mailtrap email template"),
+  // Not z.record(): its `propertyNames` makes the AI SDK warn with OpenAI models.
   templateVariables: z
-    .record(z.string(), z.unknown())
+    .object({})
+    .catchall(z.unknown())
     .optional()
     .describe("Values for the template's variables, keyed by variable name"),
 };

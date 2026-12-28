@@ -1,4 +1,4 @@
-import { generateText, isStepCount } from "ai";
+import { asSchema, generateText, isStepCount, type FlexibleSchema } from "ai";
 import { MockLanguageModelV4 } from "ai/test";
 import { describe, expect, it } from "vitest";
 
@@ -46,6 +46,16 @@ describe("mailtrapTools", () => {
     expect(Object.keys(mailtrapInboundTools({ inboxId: 7 }))).not.toContain(
       "listInboundInboxes"
     );
+  });
+
+  it("has no propertyNames in its schemas, which OpenAI doesn't support", async () => {
+    const schemas = await Promise.all(
+      Object.values(mailtrapTools()).map(
+        (t) => asSchema(t.inputSchema as FlexibleSchema<unknown>).jsonSchema
+      )
+    );
+
+    expect(JSON.stringify(schemas)).not.toContain("propertyNames");
   });
 
   it("works with generateText", async () => {
