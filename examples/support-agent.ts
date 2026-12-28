@@ -13,7 +13,7 @@ if (!Number.isInteger(inboxId)) {
 }
 
 const result = await generateText({
-  model: "openai/gpt-5-mini",
+  model: "openai/gpt-6-luna",
   tools: mailtrapInboundTools({ inboxId }),
   toolApproval: { replyToInboundMessage: "user-approval" },
   stopWhen: isStepCount(5),

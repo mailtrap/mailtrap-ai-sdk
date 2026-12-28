@@ -7,7 +7,7 @@ import { generateText, isStepCount } from "ai";
 import { mailtrapTools } from "mailtrap-ai-sdk";
 
 const { text } = await generateText({
-  model: "openai/gpt-5-mini",
+  model: "openai/gpt-6-luna",
   tools: mailtrapTools(),
   stopWhen: isStepCount(5),
   prompt: "Find the latest support thread about order 42 and reply that it ships today.",
